@@ -1,9 +1,22 @@
 .env
+.env.*
+!.env.example
 **/bin/
 **/obj/
 node_modules/
 dist/
 .angular/
+coverage/
+TestResults/
+*.coverage
+*.coveragexml
+
+# IDE and developer-local settings
+.vs/
+*.user
+*.suo
+appsettings.Local.json
+appsettings.Development.Local.json
 
 # Internal planning notes (not part of the application repository)
 beta-reader-platform-project-brief.md

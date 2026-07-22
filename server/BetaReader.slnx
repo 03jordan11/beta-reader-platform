@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="BetaReader.Api/BetaReader.Api.csproj" />
+  <Project Path="BetaReader.Application/BetaReader.Application.csproj" />
+  <Project Path="BetaReader.Domain/BetaReader.Domain.csproj" />
+  <Project Path="BetaReader.Infrastructure/BetaReader.Infrastructure.csproj" />
+  <Project Path="BetaReader.Tests.Integration/BetaReader.Tests.Integration.csproj" />
+  <Project Path="BetaReader.Tests.Unit/BetaReader.Tests.Unit.csproj" />
+</Solution>
