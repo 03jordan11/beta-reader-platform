@@ -1,0 +1,10 @@
+.env
+**/bin/
+**/obj/
+node_modules/
+dist/
+.angular/
+
+# Internal planning notes (not part of the application repository)
+beta-reader-platform-project-brief.md
+PROJECT_WORKING_AGREEMENT.md
